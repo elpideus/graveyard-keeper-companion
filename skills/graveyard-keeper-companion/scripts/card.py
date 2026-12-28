@@ -1,8 +1,10 @@
 """Build a picture recipe card with icons embedded (works where outside images are blocked).
 Usage: python card.py out.html "Life extract" "Distillation cube" "Heart:2-3" "Maggot:1-2"
 """
-import json,sys,os,html
-icons=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','assets','icons.json')))
+import json,sys,os,html,glob
+icons={}
+for f in glob.glob(os.path.join(glob.escape(os.path.dirname(os.path.abspath(__file__))),'..','assets','icons-*.json')):
+    icons.update(json.load(open(f,encoding='utf-8')))
 low={k.lower():v for k,v in icons.items()}
 def row(name,qty='',size=48):
     b=low.get(name.lower())

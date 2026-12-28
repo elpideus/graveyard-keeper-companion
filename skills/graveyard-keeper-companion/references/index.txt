@@ -1,7 +1,7 @@
-100% Achievement Guide | guides-other.md
-12-Skull Corpse Preparation | guides-other.md
-26 White Skulls Corpse Guide | guides-other.md
-26 White Skulls Guide (Need Better Save Souls DLC) | guides-other.md
+100% Achievement Guide | guides-other-1.md
+12-Skull Corpse Preparation | guides-other-1.md
+26 White Skulls Corpse Guide | guides-other-1.md
+26 White Skulls Guide (Need Better Save Souls DLC) | guides-other-1.md
 A Brick from The Church | items-a-l.md
 A bowl of lentils | items-a-l.md
 A bowl of pumpkin soup | items-a-l.md
@@ -18,15 +18,15 @@ Acceleration extract | items-a-l.md
 Acceleration powder | items-a-l.md
 Acceleration solution | items-a-l.md
 Accepted invitation | people-places.md
-Achievements | guides-other.md
+Achievements | guides-other-1.md
 Acid | items-a-l.md
 Acid injection | items-a-l.md
 Active key | people-places.md
 Adam | people-places.md
 Advanced conical flasks | items-a-l.md
 Alchemist's bag | items-a-l.md
-Alchemy | guides-other.md
-Alchemy Lab | guides-other.md
+Alchemy | guides-other-1.md
+Alchemy Lab | guides-other-1.md
 Alchemy mill | stations-tech.md
 Alchemy rack | stations-tech.md
 Alchemy recipe | items-a-l.md
@@ -35,7 +35,7 @@ Alchemy workbench (tier II) | stations-tech.md
 Alcohol | items-a-l.md
 Alcohol distiller | stations-tech.md
 Alkali | items-a-l.md
-Alpha versions | guides-other.md
+Alpha versions | guides-other-1.md
 Amulet of The Ancient God | items-a-l.md
 Anatomy and Alchemy (Tech Tree) | stations-tech.md
 Anchovy | items-a-l.md
@@ -85,8 +85,8 @@ Berry juice | items-a-l.md
 Berry pie | items-a-l.md
 Berry pudding | items-a-l.md
 Berserk potion | items-a-l.md
-Better Save Soul | guides-other.md
-Big marble rock | guides-other.md
+Better Save Soul | guides-other-1.md
+Big marble rock | guides-other-1.md
 Big universal bag | items-a-l.md
 Bishop | people-places.md
 Black and gold cloak | people-places.md
@@ -97,13 +97,13 @@ Blockage | stations-tech.md
 Blood | items-a-l.md
 Blood fountain | stations-tech.md
 Bloody nails | items-a-l.md
-Blue Techpoint Checklist | guides-other.md
+Blue Techpoint Checklist | guides-other-1.md
 Blue fish fillet | items-a-l.md
 Blue jelly | items-a-l.md
 Blue paint | items-a-l.md
-Blueprint Desk | guides-other.md
+Blueprint Desk | guides-other-1.md
 Blueprints | stations-tech.md
-Blutbrunnen | guides-other.md
+Blutbrunnen | guides-other-1.md
 Boiled egg | items-a-l.md
 Bone | items-a-l.md
 Book | items-a-l.md
@@ -120,7 +120,7 @@ Bottle of grape juice | items-a-l.md
 Box Rack | stations-tech.md
 Brain | items-a-l.md
 Bread | items-a-l.md
-Breaking Dead | guides-other.md
+Breaking Dead | guides-other-1.md
 Bream | items-a-l.md
 Brewing stand | stations-tech.md
 Broken glass | items-a-l.md
@@ -143,8 +143,8 @@ Cabbage seed | items-a-l.md
 Cabbage soup | items-a-l.md
 Cabin in the woods | people-places.md
 Cake | items-a-l.md
-Camp | guides-other.md
-Camp bed | guides-other.md
+Camp | guides-other-1.md
+Camp bed | guides-other-1.md
 Candelabra I | stations-tech.md
 Candelabra II | stations-tech.md
 Candelabra III | stations-tech.md
@@ -159,9 +159,9 @@ Carrot seed | items-a-l.md
 Carved wood | items-a-l.md
 Carved wood (silver quality) | items-a-l.md
 Casual prayer | items-a-l.md
-Categoría:Módulos de Utilidades | guides-other.md
+Categoría:Módulos de Utilidades | guides-other-1.md
 Cauldron | people-places.md
-Cellar | guides-other.md
+Cellar | guides-other-1.md
 Cellar workbench | stations-tech.md
 Ceramic bowls | items-a-l.md
 Ceramic funeral urn | items-a-l.md
@@ -178,7 +178,7 @@ Cheese pie | items-a-l.md
 Chest | stations-tech.md
 Chicken egg | items-a-l.md
 Chopping spot | stations-tech.md
-Church | guides-other.md
+Church | guides-other-1.md
 Church bench | stations-tech.md
 Church workbench | stations-tech.md
 Circular saw | stations-tech.md
@@ -194,26 +194,26 @@ Combo prayer | items-a-l.md
 Communion cookie | items-a-l.md
 Complex iron parts | items-a-l.md
 Compost heap | stations-tech.md
-Concepts | guides-other.md
+Concepts | guides-other-1.md
 Confessional | stations-tech.md
 Conical flasks | items-a-l.md
 Cook | people-places.md
 Cookbook | items-a-l.md
 Cookery (Tech Tree) | stations-tech.md
-Cooking | guides-other.md
+Cooking | guides-other-1.md
 Corpse | items-a-l.md
 Cory | people-places.md
 Crate factory | stations-tech.md
 Crates | stations-tech.md
 Cream of mushroom soup | items-a-l.md
 Creamy vegetable soup | items-a-l.md
-Crematorium | guides-other.md
+Crematorium | guides-other-1.md
 Croissant | items-a-l.md
 Crop waste | items-a-l.md
 Crucified skeleton | stations-tech.md
 Crucified skeleton on the wall | stations-tech.md
-Currency | guides-other.md
-Curtains | guides-other.md
+Currency | guides-other-1.md
+Curtains | guides-other-1.md
 Damask sword | items-a-l.md
 Damask sword with gem | items-a-l.md
 Dark Green Paint | items-a-l.md
@@ -225,7 +225,7 @@ Dark heart | items-a-l.md
 Dark injection | items-a-l.md
 Dark intestine | items-a-l.md
 Dark lungs | items-a-l.md
-Days | guides-other.md
+Days | guides-other-1.md
 Death extract | items-a-l.md
 Death powder | items-a-l.md
 Death solution | items-a-l.md
@@ -242,11 +242,11 @@ Donation box | stations-tech.md
 Donkey | people-places.md
 Door Hinge | items-a-l.md
 Dough | items-a-l.md
-Dungeon | guides-other.md
+Dungeon | guides-other-1.md
 Edible mushroom | items-a-l.md
 Eel | items-a-l.md
-Effects | guides-other.md
-Eight Tips to Improve Your Graveyard | guides-other.md
+Effects | guides-other-1.md
+Eight Tips to Improve Your Graveyard | guides-other-1.md
 Electric powder | items-a-l.md
 Embalming table | stations-tech.md
 Emitter | stations-tech.md
@@ -257,7 +257,7 @@ Energy elixir | items-a-l.md
 Energy potion | items-a-l.md
 Eternal burning coal | people-places.md
 Euric | people-places.md
-Euric's Room | guides-other.md
+Euric's Room | guides-other-1.md
 Excellent fishing rod | items-a-l.md
 Exhumation permission | items-a-l.md
 Faceted diamond | items-a-l.md
@@ -267,22 +267,22 @@ Fancy lentil soup | items-a-l.md
 Farmer | people-places.md
 Farmer's Son | people-places.md
 Farmer's bag | items-a-l.md
-Farming | guides-other.md
+Farming | guides-other-1.md
 Farming and Nature (Tech Tree) | stations-tech.md
 Fat | items-a-l.md
 Feather | items-a-l.md
-Felling site | guides-other.md
+Felling site | guides-other-1.md
 Fence supplies For Garden | stations-tech.md
-Fermentation | guides-other.md
+Fermentation | guides-other-1.md
 Fermentation barrel | stations-tech.md
 Firewood | items-a-l.md
 Fish nuggets | items-a-l.md
 Fish soup | items-a-l.md
-Fishing | guides-other.md
+Fishing | guides-other-1.md
 Fix the Fence | stations-tech.md
 Flask | items-a-l.md
 Flavor enhancer | items-a-l.md
-Flavored Goo Breakdown | guides-other.md
+Flavored Goo Breakdown | guides-other-1.md
 Flax | items-a-l.md
 Flesh | items-a-l.md
 Flitch | items-a-l.md
@@ -298,7 +298,7 @@ Fuel | items-a-l.md
 Furnace | stations-tech.md
 Furnace II | stations-tech.md
 Furnace III | stations-tech.md
-Game of Crone | guides-other.md
+Game of Crone | guides-other-1.md
 Garden bed with sticks | stations-tech.md
 Garden certificate | people-places.md
 Gerry | people-places.md
@@ -329,11 +329,11 @@ Gravesite | stations-tech.md
 Gravestone | items-a-l.md
 Gravestone II | items-a-l.md
 Gravestone III | items-a-l.md
-Graveyard Keeper | guides-other.md
-Graveyard Keeper Wiki | guides-other.md
-Graveyard Keeper Wiki/Bottom section | guides-other.md
-Graveyard Keeper Wiki/Flex section | guides-other.md
-Graveyard Keeper Wiki/Top section | guides-other.md
+Graveyard Keeper | guides-other-1.md
+Graveyard Keeper Wiki | guides-other-1.md
+Graveyard Keeper Wiki/Bottom section | guides-other-1.md
+Graveyard Keeper Wiki/Flex section | guides-other-1.md
+Graveyard Keeper Wiki/Top section | guides-other-1.md
 Graveyard scroll | people-places.md
 Green Paint | items-a-l.md
 Green apple | items-a-l.md
@@ -343,14 +343,14 @@ Grindstone | stations-tech.md
 Growth enhancer | items-a-l.md
 Guards | people-places.md
 Gudgeon | items-a-l.md
-Guides & Tutorials | guides-other.md
+Guides & Tutorials | guides-other-1.md
 Gunter | people-places.md
 Gypsy Baron | people-places.md
 Hand mixer | stations-tech.md
 Hard cover | items-a-l.md
-Harmed soul | guides-other.md
+Harmed soul | guides-other-1.md
 Heal potion | people-places.md
-Healed soul | guides-other.md
+Healed soul | guides-other-1.md
 Health extract | items-a-l.md
 Health powder | items-a-l.md
 Health solution | items-a-l.md
@@ -366,17 +366,17 @@ Hops | items-a-l.md
 Hops seed | items-a-l.md
 Horadric | people-places.md
 Horadric/zh | people-places.md
-Hornetman | guides-other.md
+Hornetman | guides-other-1.md
 Household utensils rack | stations-tech.md
-How to play guide for Graveyard Keeper | guides-other.md
-Ice Axe | guides-other.md
+How to play guide for Graveyard Keeper | guides-other-1.md
+Ice Axe | guides-other-1.md
 Ice axe | items-a-l.md
 Incense | items-a-l.md
 Incense II | items-a-l.md
 Incense burner | stations-tech.md
 Incense burner II | stations-tech.md
 Increase yard space | stations-tech.md
-Industriousness | guides-other.md
+Industriousness | guides-other-1.md
 Infusion | people-places.md
 Ink | items-a-l.md
 Inquisitor | people-places.md
@@ -390,16 +390,16 @@ Iron ingot | items-a-l.md
 Iron ore | items-a-l.md
 Iron ore stockpile | stations-tech.md
 Iron unicorn horns | items-a-l.md
-Iron wedges | guides-other.md
-Items | guides-other.md
-Jelly of incredible power | guides-other.md
+Iron wedges | guides-other-1.md
+Items | guides-other-1.md
+Jelly of incredible power | guides-other-1.md
 Jewelry | items-a-l.md
 Jewelry table | stations-tech.md
 Jointing | items-a-l.md
 Jug of milk | items-a-l.md
 Keepers journal | people-places.md
 Keepers key | people-places.md
-Key Features | guides-other.md
+Key Features | guides-other-1.md
 Kill the slimes (Quest) | people-places.md
 Koukol | people-places.md
 Krezvold | people-places.md
@@ -418,7 +418,7 @@ Letter to the blacksmith | people-places.md
 Life extract | items-a-l.md
 Life powder | items-a-l.md
 Life solution | items-a-l.md
-Lighthouse | guides-other.md
+Lighthouse | guides-other-1.md
 Lighthouse Keeper | people-places.md
 Limestone | items-a-l.md
 Locations | people-places.md
@@ -463,14 +463,14 @@ Merchant | people-places.md
 Metal scrap | items-m-z.md
 Mill | stations-tech.md
 Miller | people-places.md
-Mining | guides-other.md
+Mining | guides-other-1.md
 Mirror of pride | people-places.md
 Miss Chain | people-places.md
 Misty Quagmire | people-places.md
 Moneylender | people-places.md
 Monks | people-places.md
-Monsters | guides-other.md
-Morgue | guides-other.md
+Monsters | guides-other-1.md
+Morgue | guides-other-2.md
 Mortuary rack | stations-tech.md
 Moth | items-m-z.md
 Mountain fort | people-places.md
@@ -481,13 +481,13 @@ NPCs | people-places.md
 Nails | items-m-z.md
 Necklace | people-places.md
 Necronomicon | people-places.md
-Nori | guides-other.md
+Nori | guides-other-2.md
 Note from unknown | items-m-z.md
 Notes | items-m-z.md
 Obsidian | items-m-z.md
 Ode for Bishop | items-m-z.md
 Oil | items-m-z.md
-Old book | guides-other.md
+Old book | guides-other-2.md
 Old rusty key | items-m-z.md
 Omelette | items-m-z.md
 Onion | items-m-z.md
@@ -499,7 +499,7 @@ Order powder | items-m-z.md
 Order solution | items-m-z.md
 Organ Workbench | stations-tech.md
 Organs | items-m-z.md
-Other topics | guides-other.md
+Other topics | guides-other-2.md
 Package of meat | people-places.md
 Packing table | stations-tech.md
 Pagan amulet of spirit summoning | people-places.md
@@ -519,7 +519,7 @@ Peat | items-m-z.md
 Pen and ink | items-m-z.md
 Perch | items-m-z.md
 Perfume | people-places.md
-Perks | guides-other.md
+Perks | guides-other-2.md
 Pickaxe I | items-m-z.md
 Pickaxe II | items-m-z.md
 Piece of donkey hair | people-places.md
@@ -532,11 +532,11 @@ Place for burning corpses | stations-tech.md
 Place for lantern | stations-tech.md
 Place for the apple tree | stations-tech.md
 Place for the berry bush | stations-tech.md
-Plantilla:Tl | guides-other.md
+Plantilla:Tl | guides-other-2.md
 Polishing paste | items-m-z.md
 Porcelain funeral urn | items-m-z.md
 Porcelain pitcher | items-m-z.md
-Portal | guides-other.md
+Portal | guides-other-2.md
 Porter station | stations-tech.md
 Potter's wheel | stations-tech.md
 Prayer for donations | items-m-z.md
@@ -549,7 +549,7 @@ Prayer for repentance | items-m-z.md
 Prayer for repose | items-m-z.md
 Prayer for retribution | items-m-z.md
 Prayer for shoots and roots | items-m-z.md
-Prayer for soul's thorough cleansing | guides-other.md
+Prayer for soul's thorough cleansing | guides-other-2.md
 Prayer for souls' contentment | items-m-z.md
 Prayer for souls' repose | items-m-z.md
 Prayer for souls' thorough cleansing | items-m-z.md
@@ -557,7 +557,7 @@ Preparation place | stations-tech.md
 Preparation place II | stations-tech.md
 Preservative | items-m-z.md
 Preservative injection | items-m-z.md
-Priest.png | guides-other.md
+Priest.png | guides-other-2.md
 Priestess Ring | items-m-z.md
 Priests Medallion | items-m-z.md
 Priests Signet | items-m-z.md
@@ -571,44 +571,44 @@ Pyrite | items-m-z.md
 Quality fertilizer I | items-m-z.md
 Quality fertilizer II | items-m-z.md
 Quality fish fillet | items-m-z.md
-Questions&Answers | guides-other.md
-Quests | guides-other.md
+Questions&Answers | guides-other-2.md
+Quests | guides-other-2.md
 Rage potion | items-m-z.md
 Random text generator | stations-tech.md
 Rare Dagger | items-m-z.md
 Raw sliced meat | items-m-z.md
-Recipe alchemists bag | guides-other.md
-Recipe farmers bag | guides-other.md
+Recipe alchemists bag | guides-other-2.md
+Recipe farmers bag | guides-other-2.md
 Recipe fish delicacies | items-m-z.md
 Recipe pies | items-m-z.md
 Recipe simple and tasty | items-m-z.md
-Recipe special beer | guides-other.md
+Recipe special beer | guides-other-2.md
 Recipe sweet baking | items-m-z.md
 Recipe tasty and healthy | items-m-z.md
 Recipe: Big universal bag | items-m-z.md
 Red Paint | items-m-z.md
-Red Techpoint Checklist | guides-other.md
+Red Techpoint Checklist | guides-other-2.md
 Red apple | items-m-z.md
 Red flower | items-m-z.md
 Red jelly | items-m-z.md
 Red mushroom | items-m-z.md
-Red paint | guides-other.md
+Red paint | guides-other-2.md
 Red wine | items-m-z.md
-Refugee Happiness | guides-other.md
+Refugee Happiness | guides-other-2.md
 Refugee camp | people-places.md
-Reputation | guides-other.md
-Requirements | guides-other.md
-Research Obsidian | guides-other.md
-Residential tent | guides-other.md
-Restoration tools | guides-other.md
+Reputation | guides-other-2.md
+Requirements | guides-other-2.md
+Research Obsidian | guides-other-2.md
+Residential tent | guides-other-2.md
+Restoration tools | guides-other-2.md
 Restore injection | items-m-z.md
 Restoring potion | items-m-z.md
 Resurrection table | stations-tech.md
-Revolutionary donkey banner | guides-other.md
-Revolutionary message | guides-other.md
+Revolutionary donkey banner | guides-other-2.md
+Revolutionary message | guides-other-2.md
 Revolutionary message 2 | items-m-z.md
 Rightful citizen papers | people-places.md
-River | guides-other.md
+River | guides-other-2.md
 River sand | items-m-z.md
 Roof tile | items-m-z.md
 Rosa | people-places.md
@@ -619,26 +619,26 @@ Rusty hammer | items-m-z.md
 Rusty pickaxe | items-m-z.md
 Rusty shovel | items-m-z.md
 Rusty sword | items-m-z.md
-Sacrifice Zone | guides-other.md
+Sacrifice Zone | guides-other-2.md
 Salmon | items-m-z.md
 Salt | items-m-z.md
 Salty fork | people-places.md
-Sand mounds | guides-other.md
+Sand mounds | guides-other-2.md
 Sandwich | items-m-z.md
 Sardine | items-m-z.md
-Save Editing | guides-other.md
+Save Editing | guides-other-2.md
 Sawhorse | stations-tech.md
 Science | items-m-z.md
 Scroll of Teleportation | items-m-z.md
-Scroll of ghoul raising | guides-other.md
+Scroll of ghoul raising | guides-other-2.md
 Scroll of teleportation | items-m-z.md
 Scrollshelf | stations-tech.md
-Sea | guides-other.md
+Sea | guides-other-2.md
 Seed oil | items-m-z.md
-Sermon | guides-other.md
+Sermon | guides-other-2.md
 Shepherd | people-places.md
 Shit | items-m-z.md
-Shovel | guides-other.md
+Shovel | guides-other-2.md
 Shovel I | items-m-z.md
 Shovel II | items-m-z.md
 Silk | items-m-z.md
@@ -664,9 +664,9 @@ Smithing (Tech Tree) | stations-tech.md
 Snake | people-places.md
 Soft church bench | stations-tech.md
 Softcover | items-m-z.md
-Soul Gratitude | guides-other.md
+Soul Gratitude | guides-other-2.md
 Soul Receiver | stations-tech.md
-Soul container | guides-other.md
+Soul container | guides-other-2.md
 Soul container I | stations-tech.md
 Soul container II | stations-tech.md
 Soul container III | stations-tech.md
@@ -676,7 +676,7 @@ Soul extractor II | stations-tech.md
 Soul extractor III | stations-tech.md
 Soul healer | stations-tech.md
 Soul portal | stations-tech.md
-Souls room | guides-other.md
+Souls room | guides-other-2.md
 Speed potion | items-m-z.md
 Spice Paint | items-m-z.md
 Spices | items-m-z.md
@@ -712,7 +712,7 @@ Stone grave fence VIII | items-m-z.md
 Stone plinth | items-m-z.md
 Stone prayer station | stations-tech.md
 Stone repair kit | items-m-z.md
-Stone rock | guides-other.md
+Stone rock | guides-other-2.md
 Stone sarcophagus | items-m-z.md
 Stone sculpture | items-m-z.md
 Stone sculpture II | items-m-z.md
@@ -721,18 +721,18 @@ Stone sculpture IV | items-m-z.md
 Stone sculpture V | items-m-z.md
 Stone sculpture VI | items-m-z.md
 Stone stockpile | stations-tech.md
-Storage | guides-other.md
+Storage | guides-other-2.md
 Story | items-m-z.md
-Stranger sins | guides-other.md
+Stranger sins | guides-other-2.md
 Study table | stations-tech.md
 Sturgeon | items-m-z.md
 Sulfur | items-m-z.md
 Sun cream for vampires | items-m-z.md
 Swamp bridge | stations-tech.md
-Sweet Home | guides-other.md
+Sweet Home | guides-other-2.md
 Sword | items-m-z.md
-Talking Skull | guides-other.md
-Talking Skull Cellar | guides-other.md
+Talking Skull | guides-other-2.md
+Talking Skull Cellar | guides-other-2.md
 Tanner | people-places.md
 Tanner's workplace | stations-tech.md
 Tanning agent | items-m-z.md
@@ -740,11 +740,11 @@ Tavern reputation | items-m-z.md
 Techbook | items-m-z.md
 Technologies | stations-tech.md
 Teleportstone | items-m-z.md
-The Dead Horse | guides-other.md
-The Graveyard | guides-other.md
+The Dead Horse | guides-other-2.md
+The Graveyard | guides-other-2.md
 The Legionary Dagger | items-m-z.md
-The Swamp | guides-other.md
-The Town | guides-other.md
+The Swamp | guides-other-2.md
+The Town | guides-other-2.md
 The Village | people-places.md
 Theology (Tech Tree) | stations-tech.md
 Thread | items-m-z.md
@@ -757,7 +757,7 @@ Town pass | people-places.md
 Toxic extract | items-m-z.md
 Toxic powder | items-m-z.md
 Toxic solution | items-m-z.md
-Trade Office | guides-other.md
+Trade Office | guides-other-2.md
 Trade license | people-places.md
 Tree apple seedling | items-m-z.md
 Tress | people-places.md
@@ -773,24 +773,24 @@ Vegetable patty | items-m-z.md
 Vegetable salad | items-m-z.md
 Vegetable soup | items-m-z.md
 Vegetable stew | items-m-z.md
-Vendors | guides-other.md
-Versions | guides-other.md
+Vendors | guides-other-2.md
+Versions | guides-other-2.md
 Village Pond | people-places.md
 Vine press | stations-tech.md
 Vine trellis | stations-tech.md
 Vineyard workbench | stations-tech.md
 Violet Paint | items-m-z.md
-Vision | guides-other.md
+Vision | guides-other-2.md
 Wall Crematorium | stations-tech.md
 Wall candelabra I | stations-tech.md
 Wall candelabra II | stations-tech.md
 Wall candelabra III | stations-tech.md
 Water | items-m-z.md
 Water pump | stations-tech.md
-Water well I | guides-other.md
+Water well I | guides-other-2.md
 Well | stations-tech.md
 Wheat | items-m-z.md
-Wheat Farm | guides-other.md
+Wheat Farm | guides-other-2.md
 Wheat seed | items-m-z.md
 Whetstone | items-m-z.md
 White fish fillet | items-m-z.md
@@ -816,14 +816,14 @@ Wooden marker | items-m-z.md
 Wooden plank | items-m-z.md
 Wooden prayer station | stations-tech.md
 Wooden stick | items-m-z.md
-Work Stations | guides-other.md
+Work Stations | guides-other-2.md
 Workbench | stations-tech.md
-Workyard | guides-other.md
-Writing | guides-other.md
+Workyard | guides-other-2.md
+Writing | guides-other-2.md
 Yellow Paint | items-m-z.md
 Yellow flower | items-m-z.md
 Yorick | people-places.md
-Zombie | guides-other.md
+Zombie | guides-other-2.md
 Zombie alchemy decomposer | stations-tech.md
 Zombie alchemy workbench | stations-tech.md
 Zombie farm | stations-tech.md

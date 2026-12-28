@@ -48,7 +48,7 @@ The wiki is bundled with this skill. Use it before any web search.
    - `items-a-l.md`, `items-m-z.md`: items, where to get them, prices
    - `stations-tech.md`: workstations, tech trees
    - `people-places.md`: NPCs, days, locations, quests
-   - `guides-other.md`: mechanics, DLCs, everything else
+   - `guides-other-1.md`, `guides-other-2.md`: mechanics, DLCs, everything else
 3. **Not there:** fetch the wiki page directly: `https://graveyardkeeper.fandom.com/wiki/Item_name` or `https://graveyardkeeper.fandom.com/api.php?action=parse&page=Item_name&prop=wikitext&format=json`
 4. **Last resort:** web search.
 
@@ -62,7 +62,7 @@ Add icons to "how do I make / get / find X" answers if they can be shown. Pictur
 
 Use the first that works here:
 
-1. **Terminal or code available (Claude Code):** run `python3 scripts/card.py <temp dir>/gk-card.html "Result" "Station" "Item:qty" ...` from this skill's folder. It embeds icons from `assets/icons.json`. Open the file for me (`xdg-open`, `open` or `start`) and give its path. Still write the short text answer.
+1. **Terminal or code available (Claude Code):** run `python3 scripts/card.py <temp dir>/gk-card.html "Result" "Station" "Item:qty" ...` from this skill's folder. It embeds icons from `assets/icons-*.json`. Open the file for me (`xdg-open`, `open` or `start`) and give its path. Still write the short text answer.
 2. **Canvas / artifact with web images:** a small HTML card using `<img referrerpolicy="no-referrer" src="URL" width="48">`.
 3. **In chat:** `![name](URL)`.
 4. Otherwise: text plus one wiki link. Don't explain why.
