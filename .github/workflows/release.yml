@@ -1,0 +1,40 @@
+name: Package skill
+
+on:
+  release:
+    types: [published]
+  # Manual run: builds the zip as a downloadable artifact, without a release.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build zip
+        env:
+          TAG: ${{ github.event.release.tag_name || 'dev' }}
+        run: |
+          test -f graveyard-keeper-companion/SKILL.md
+          cp LICENSE graveyard-keeper-companion/LICENSE
+          ZIP="graveyard-keeper-companion-${TAG//\//-}.zip"
+          zip -r "$ZIP" graveyard-keeper-companion -x '*/__pycache__/*' '*.DS_Store'
+          echo "ZIP=$ZIP" >> "$GITHUB_ENV"
+
+      - name: Attach to release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" "$ZIP" --clobber
+
+      - name: Upload artifact
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v7
+        with:
+          name: graveyard-keeper-companion
+          path: ${{ env.ZIP }}
