@@ -19,10 +19,14 @@ jobs:
         env:
           TAG: ${{ github.event.release.tag_name || 'dev' }}
         run: |
-          test -f graveyard-keeper-companion/SKILL.md
-          cp LICENSE graveyard-keeper-companion/LICENSE
+          test -f skills/graveyard-keeper-companion/SKILL.md
+          VERSION=$(python3 -c 'import json; print(json.load(open(".claude-plugin/plugin.json"))["version"])')
+          if [ "$TAG" != dev ] && [ "$TAG" != "v$VERSION" ]; then
+            echo "::warning::Tag $TAG does not match plugin.json version $VERSION; plugin users may not get this update."
+          fi
+          cp LICENSE skills/graveyard-keeper-companion/LICENSE
           ZIP="graveyard-keeper-companion-${TAG//\//-}.zip"
-          zip -r "$ZIP" graveyard-keeper-companion -x '*/__pycache__/*' '*.DS_Store'
+          (cd skills && zip -r "../$ZIP" graveyard-keeper-companion -x '*/__pycache__/*' '*.DS_Store')
           echo "ZIP=$ZIP" >> "$GITHUB_ENV"
 
       - name: Attach to release

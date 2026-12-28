@@ -1,0 +1,9 @@
+{
+  "name": "graveyard-keeper-companion",
+  "version": "1.1.0",
+  "description": "Short, spoiler-free answers about Graveyard Keeper, with a bundled offline wiki and per-save progress tracking. Unofficial fan project.",
+  "author": { "name": "elpideus", "url": "https://github.com/elpideus" },
+  "repository": "https://github.com/elpideus/graveyard-keeper-companion",
+  "license": "SEE LICENSE IN README.md",
+  "keywords": ["graveyard-keeper", "game-companion", "wiki"]
+}

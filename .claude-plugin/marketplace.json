@@ -1,0 +1,12 @@
+{
+  "name": "graveyard-keeper-companion",
+  "owner": { "name": "elpideus" },
+  "description": "Graveyard Keeper companion skill",
+  "plugins": [
+    {
+      "name": "graveyard-keeper-companion",
+      "source": "./",
+      "description": "Short answers about Graveyard Keeper, with a bundled offline wiki."
+    }
+  ]
+}
